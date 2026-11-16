@@ -1,0 +1,29 @@
+{
+    "ORD1001": {
+        "customer_name": "John Smith",
+        "product": "Laptop",
+        "amount": 1200,
+        "status": "Shipped",
+        "tracking_number": "TRK12345",
+        "delivery_date": "2026-11-19",
+        "return_requested": false
+    },
+    "ORD1002": {
+        "customer_name": "Sarah Johnson",
+        "product": "Wireless Headphones",
+        "amount": 150,
+        "status": "Cancelled",
+        "tracking_number": null,
+        "delivery_date": null,
+        "return_requested": false
+    },
+    "ORD1003": {
+        "customer_name": "Michael Brown",
+        "product": "Smart Watch",
+        "amount": 250,
+        "status": "Delivered",
+        "tracking_number": "TRK67890",
+        "delivery_date": "2026-11-10",
+        "return_requested": true
+    }
+}
