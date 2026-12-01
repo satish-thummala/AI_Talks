@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <!-- Chat Header -->
+        <header class="chat-header">
+            <div class="bot-avatar">AI</div>
+            <div>
+                <h2>AI Assistant</h2>
+                <p><span class="status-dot"></span> Online</p>
+            </div>
+        </header>
+
+        <!-- Chat Messages -->
+        <main class="chat-messages" id="chatMessages">
+
+            <div class="message bot-message">
+                <div class="message-avatar">AI</div>
+                <div class="message-content">
+                    Hello! I'm your AI assistant.
+                    How can I help you today?
+                </div>
+            </div>
+
+        </main>
+
+        <!-- Loading Indicator -->
+        <div class="typing-indicator" id="typingIndicator">
+            <span></span>
+            <span></span>
+            <span></span>
+            <small>AI is thinking...</small>
+        </div>
+
+        <!-- Message Input -->
+        <form class="chat-input-area" id="chatForm">
+
+            <input type="text" id="userInput" placeholder="Ask me anything..." autocomplete="off" maxlength="4000"
+                required>
+
+            <button type="submit" id="sendButton">
+                Send
+            </button>
+
+        </form>
+
+        <footer class="chat-footer">
+            AI responses may not always be accurate.
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
